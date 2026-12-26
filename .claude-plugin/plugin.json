@@ -1,0 +1,11 @@
+{
+  "name": "data-skills-steroid",
+  "version": "1.0.0",
+  "description": "Turn messy data into decisions with ten skills for SQL, analysis, charts, ML checks and honest reporting.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
